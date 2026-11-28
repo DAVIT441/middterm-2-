@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: #07121e;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  --page-bg: #07121e;
+  --header-bg: #07131d;
+  --surface: #0c1a28;
+  --card-bg: #102235;
+  --input-bg: #07131d;
+  --text-primary: #e7f2f3;
+  --text-strong: #f1fbfb;
+  --text-muted: #9db1b5;
+  --text-subtle: #718b91;
+  --border-color: #24424e;
+  --border-soft: #1b3641;
+  --accent: #44d5ba;
+  --accent-hover: #69f0d2;
+  --accent-contrast: #06121c;
+  --accent-glow: rgb(68 213 186 / 16%);
+  --highlight: #50edb0;
+  --alive-bg: #12392e;
+  --alive-text: #77edaa;
+  --dead-bg: #44242d;
+  --dead-text: #ff9aab;
+  --unknown-bg: #24323c;
+  --unknown-text: #b0c1c6;
+  --danger-bg: #301f26;
+  --danger-border: #75414c;
+  --danger-text: #ffc1ca;
+  --shadow-color: rgb(0 0 0 / 22%);
+  min-height: 100vh;
+  color: var(--text-primary);
+  background-color: var(--page-bg);
+  transition: color 180ms ease, background-color 180ms ease;
+}
+
+.app-shell[data-theme="light"] {
+  --page-bg: #f4f1e9;
+  --header-bg: #eeebe2;
+  --surface: #faf8f2;
+  --card-bg: #fffdf8;
+  --input-bg: #fff;
+  --text-primary: #464b44;
+  --text-strong: #252a24;
+  --text-muted: #62665e;
+  --text-subtle: #777a71;
+  --border-color: #ded9ce;
+  --border-soft: #e4dfd4;
+  --accent: #315b40;
+  --accent-hover: #244832;
+  --accent-contrast: #fff;
+  --accent-glow: rgb(49 91 64 / 12%);
+  --highlight: #a0523d;
+  --alive-bg: #e4efe2;
+  --alive-text: #315b40;
+  --dead-bg: #f3e5e0;
+  --dead-text: #a0523d;
+  --unknown-bg: #eceae2;
+  --unknown-text: #686a62;
+  --danger-bg: #fff9f5;
+  --danger-border: #d8b8ae;
+  --danger-text: #753d32;
+  --shadow-color: rgb(64 58 46 / 8%);
+}
+
+.hero-header {
+  background-image:
+    radial-gradient(circle at 78% 16%, rgb(59 195 177 / 13%), transparent 25%),
+    radial-gradient(circle at 92% 70%, rgb(40 147 156 / 9%), transparent 21%);
+}
+
+.app-shell[data-theme="light"] .hero-header {
+  background-image:
+    radial-gradient(circle at 78% 16%, rgb(59 195 177 / 6%), transparent 25%),
+    radial-gradient(circle at 92% 70%, rgb(40 147 156 / 4%), transparent 21%);
+}
